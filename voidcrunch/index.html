@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#21083f">
+  <title>Void Crunch | Enter the Void</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">✦</span> VOID CRUNCH</a>
+    <nav aria-label="Main navigation">
+      <a class="active" href="index.html">Home</a>
+      <a href="games.html">Games</a>
+      <a href="fitness.html">Fitness Tracker</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">BIGGER CRUNCH. DEEPER FLAVOR.</p>
+        <h1>ENTER THE <span>VOID.</span></h1>
+        <p class="hero-text">Fuel your day with crunchy purple rings, quick games, and fun movement challenges.</p>
+        <div class="button-row">
+          <a class="button primary" href="games.html">Play Games</a>
+          <a class="button secondary" href="fitness.html">Track Activity</a>
+        </div>
+      </div>
+
+      <!-- Borderless 3D Cereal Box Replica -->
+      <div class="cereal-showcase" aria-label="Interactive 3D Void Crunch cereal box replica">
+        <div class="box-stage" id="box-stage">
+          <div class="cereal-box" id="cereal-box">
+            <div class="box-face box-front"></div>
+            <div class="box-face box-back"></div>
+            <div class="box-face box-right"></div>
+            <div class="box-face box-left"></div>
+            <div class="box-face box-top"></div>
+            <div class="box-face box-bottom"></div>
+          </div>
+        </div>
+
+        <p class="keeper-caption">THE VOID KEEPER</p>
+        <div class="box-controls" aria-label="Rotate cereal box">
+          <button type="button" class="box-btn" data-rot="front">Front</button>
+          <button type="button" class="box-btn" data-rot="right">Side</button>
+          <button type="button" class="box-btn" data-rot="back">Back</button>
+          <button type="button" class="box-btn" id="toggle-spin">Pause Spin</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="feature-grid">
+      <article class="feature-card">
+        <div class="feature-icon">🎮</div>
+        <h2>Play</h2>
+        <p>Try quick mini-games and beat your own high scores.</p>
+        <a href="games.html">Explore games →</a>
+      </article>
+      <article class="feature-card">
+        <div class="feature-icon">🏃</div>
+        <h2>Move</h2>
+        <p>Keep track of steps and active minutes at your own pace.</p>
+        <a href="fitness.html">Open tracker →</a>
+      </article>
+      <article class="feature-card">
+        <div class="feature-icon">🏆</div>
+        <h2>Earn</h2>
+        <p>Complete friendly challenges and collect virtual stars.</p>
+        <a href="fitness.html#challenge">See challenges →</a>
+      </article>
+    </section>
+
+    <section class="callout">
+      <div>
+        <p class="eyebrow">YOUR NEXT ADVENTURE STARTS HERE</p>
+        <h2>Ready to power up?</h2>
+        <p>Choose a game or log an activity. Every little adventure counts.</p>
+      </div>
+      <a class="button primary" href="games.html">Let's Go</a>
+    </section>
+  </main>
+
+  <nav class="quick-dock" aria-label="Quick page tabs">
+    <a class="active" href="index.html">Home</a>
+    <a href="games.html">Arcade</a>
+    <a href="fitness.html">Fitness</a>
+    <a href="#top">↑ Top</a>
+  </nav>
+
+  <footer><span>VOID CRUNCH</span> · Play • Move • Earn <span class="footer-note">Unofficial student concept website</span></footer>
+</body>
+</html>

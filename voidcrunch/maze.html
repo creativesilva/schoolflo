@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#21083f">
+  <title>Maze Run | Void Crunch</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">✦</span> VOID CRUNCH</a>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a class="active" href="games.html">Arcade</a>
+      <a href="fitness.html">Fitness Tracker</a>
+    </nav>
+  </header>
+
+  <main class="page-main">
+    <div class="subpage-tabs">
+      <a class="tab-chip primary-chip" href="games.html">← Back to Arcade</a>
+      <a class="tab-chip" href="index.html">Home</a>
+      <a class="tab-chip" href="memory.html">Memory Match →</a>
+      <a class="tab-chip" href="trivia.html">Void Trivia →</a>
+    </div>
+
+    <section class="page-heading">
+      <p class="eyebrow">VOID CRUNCH ARCADE · GAME 03</p>
+      <h1>Maze <span>Run.</span></h1>
+      <p>Navigate the dead ends and reach the golden star exit using your arrow keys, WASD, or the buttons below.</p>
+    </section>
+
+    <section class="game-panel">
+      <div class="game-topline">
+        <span class="pill">REACH THE ★ EXIT</span>
+        <span id="maze-status">Moves: 0</span>
+      </div>
+      <div class="maze-board" id="maze-board"></div>
+      <div class="maze-controls">
+        <button class="button secondary" data-move="up" aria-label="Move up">↑</button>
+        <div>
+          <button class="button secondary" data-move="left" aria-label="Move left">←</button>
+          <button class="button secondary" data-move="down" aria-label="Move down">↓</button>
+          <button class="button secondary" data-move="right" aria-label="Move right">→</button>
+        </div>
+      </div>
+      <p class="game-message" id="maze-message" aria-live="polite">Find your path from S to ★!</p>
+      <div class="button-row">
+        <button class="button primary" id="maze-reset">Restart Maze</button>
+        <a class="button secondary" href="games.html">← Back to Arcade</a>
+      </div>
+    </section>
+  </main>
+
+  <nav class="quick-dock" aria-label="Quick page tabs">
+    <a href="index.html">Home</a>
+    <a class="active" href="games.html">← Arcade</a>
+    <a href="fitness.html">Fitness</a>
+    <a href="#top">↑ Top</a>
+  </nav>
+
+  <footer><span>VOID CRUNCH</span> · Play • Move • Earn</footer>
+</body>
+</html>
