@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#21083f">
+  <title>Void Trivia | Void Crunch</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">✦</span> VOID CRUNCH</a>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a class="active" href="games.html">Arcade</a>
+      <a href="fitness.html">Fitness Tracker</a>
+    </nav>
+  </header>
+
+  <main class="page-main">
+    <div class="subpage-tabs">
+      <a class="tab-chip primary-chip" href="games.html">← Back to Arcade</a>
+      <a class="tab-chip" href="index.html">Home</a>
+      <a class="tab-chip" href="memory.html">Memory Match →</a>
+      <a class="tab-chip" href="maze.html">Maze Run →</a>
+    </div>
+
+    <section class="page-heading">
+      <p class="eyebrow">VOID CRUNCH ARCADE · GAME 04</p>
+      <h1>Void <span>Trivia.</span></h1>
+      <p>12 questions that start easy and ramp up in difficulty. How far into the Void can you go?</p>
+    </section>
+
+    <section class="game-panel">
+      <div class="game-topline">
+        <span class="pill" id="trivia-difficulty">DIFFICULTY: EASY</span>
+        <span id="trivia-progress">Question 1 of 12</span>
+      </div>
+      <div class="trivia-progress"><div id="trivia-progress-bar"></div></div>
+      <h2 id="trivia-question">Loading...</h2>
+      <div class="trivia-answers" id="trivia-answers"></div>
+      <p class="game-message" id="trivia-message" aria-live="polite">Choose your answer.</p>
+      <div class="button-row">
+        <button class="button primary" id="trivia-next" disabled>Next Question</button>
+        <a class="button secondary" href="games.html">← Back to Arcade</a>
+      </div>
+    </section>
+  </main>
+
+  <nav class="quick-dock" aria-label="Quick page tabs">
+    <a href="index.html">Home</a>
+    <a class="active" href="games.html">← Arcade</a>
+    <a href="fitness.html">Fitness</a>
+    <a href="#top">↑ Top</a>
+  </nav>
+
+  <footer><span>VOID CRUNCH</span> · Play • Move • Earn</footer>
+</body>
+</html>

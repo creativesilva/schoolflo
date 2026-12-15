@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#21083f">
+  <title>Memory Match | Void Crunch</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">✦</span> VOID CRUNCH</a>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a class="active" href="games.html">Arcade</a>
+      <a href="fitness.html">Fitness Tracker</a>
+    </nav>
+  </header>
+
+  <main class="page-main">
+    <div class="subpage-tabs">
+      <a class="tab-chip primary-chip" href="games.html">← Back to Arcade</a>
+      <a class="tab-chip" href="index.html">Home</a>
+      <a class="tab-chip" href="maze.html">Maze Run →</a>
+      <a class="tab-chip" href="trivia.html">Void Trivia →</a>
+    </div>
+
+    <section class="page-heading">
+      <p class="eyebrow">VOID CRUNCH ARCADE · GAME 02</p>
+      <h1>Memory <span>Match.</span></h1>
+      <p>Flip two cards at a time and find all 12 matching pairs.</p>
+    </section>
+
+    <section class="game-panel">
+      <div class="game-topline">
+        <span class="pill">MATCH ALL 12 PAIRS</span>
+        <span id="memory-pairs">Pairs: 0 / 12</span>
+        <span id="memory-moves">Moves: 0</span>
+      </div>
+      <div class="memory-board" id="memory-board"></div>
+      <p class="game-message" id="memory-message" aria-live="polite">Find all 12 matching pairs!</p>
+      <div class="button-row">
+        <button class="button primary" id="memory-reset">Shuffle & Restart</button>
+        <a class="button secondary" href="games.html">← Back to Arcade</a>
+      </div>
+    </section>
+  </main>
+
+  <nav class="quick-dock" aria-label="Quick page tabs">
+    <a href="index.html">Home</a>
+    <a class="active" href="games.html">← Arcade</a>
+    <a href="fitness.html">Fitness</a>
+    <a href="#top">↑ Top</a>
+  </nav>
+
+  <footer><span>VOID CRUNCH</span> · Play • Move • Earn</footer>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#21083f">
+  <title>Fitness Tracker | Void Crunch</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">✦</span> VOID CRUNCH</a>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="games.html">Games</a>
+      <a class="active" href="fitness.html">Fitness Tracker</a>
+    </nav>
+  </header>
+
+  <main class="page-main">
+    <div class="subpage-tabs">
+      <a class="tab-chip" href="index.html">← Back to Home</a>
+      <a class="tab-chip" href="games.html">Go to Arcade →</a>
+    </div>
+
+    <section class="page-heading">
+      <p class="eyebrow">YOUR ACTIVITY HUB</p>
+      <h1>Move at Your <span>Own Pace.</span></h1>
+      <p>Log movement that feels good for you. This demo saves entries only in this browser.</p>
+    </section>
+
+    <section class="tracker-grid">
+      <article class="tracker-card">
+        <h2>Today's Activity</h2>
+        <div class="tracker-number-row">
+          <div><small>STEPS</small><strong id="steps-total">0</strong></div>
+          <div><small>ACTIVE MINUTES</small><strong id="minutes-total">0</strong></div>
+        </div>
+        <form id="activity-form">
+          <label for="steps-input">Add steps</label>
+          <input id="steps-input" type="number" min="0" max="100000" placeholder="e.g. 1200" required>
+          <label for="minutes-input">Add active minutes</label>
+          <input id="minutes-input" type="number" min="0" max="1440" placeholder="e.g. 15" required>
+          <button class="button primary" type="submit">Save Activity</button>
+        </form>
+        <p class="form-message" id="activity-message" aria-live="polite">You can update your totals whenever you like.</p>
+        <button class="text-button" id="reset-activity" type="button">Reset today's demo totals</button>
+      </article>
+
+      <article class="tracker-card challenge-card" id="challenge">
+        <div class="feature-icon">🏆</div>
+        <p class="eyebrow">WEEKLY FUN CHALLENGE</p>
+        <h2>Movement Explorer</h2>
+        <p>Choose any enjoyable way to move: walk, dance, stretch, play a sport, or help with a task.</p>
+        <div class="challenge-reward"><span>✦</span><div><strong>1 Void Star</strong><small>For logging an activity today</small></div></div>
+        <p class="small-note">This is a just-for-fun challenge, not a health requirement. Rest days count too.</p>
+      </article>
+    </section>
+    <p class="privacy-note">Privacy note: this sample site does not connect to a phone's sensors, health apps, or online accounts. Entries are stored locally in this browser and are not sent anywhere.</p>
+  </main>
+
+  <nav class="quick-dock" aria-label="Quick page tabs">
+    <a href="index.html">Home</a>
+    <a href="games.html">Arcade</a>
+    <a class="active" href="fitness.html">Fitness</a>
+    <a href="#top">↑ Top</a>
+  </nav>
+
+  <footer><span>VOID CRUNCH</span> · Play • Move • Earn <span class="footer-note">Your pace, your adventure</span></footer>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#21083f">
+  <title>Games | Void Crunch</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">✦</span> VOID CRUNCH</a>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a class="active" href="games.html">Games</a>
+      <a href="fitness.html">Fitness Tracker</a>
+    </nav>
+  </header>
+
+  <main class="page-main">
+    <div class="subpage-tabs">
+      <a class="tab-chip" href="index.html">← Back to Home</a>
+      <a class="tab-chip" href="memory.html">Memory Match</a>
+      <a class="tab-chip" href="maze.html">Maze Run</a>
+      <a class="tab-chip" href="trivia.html">Void Trivia</a>
+    </div>
+
+    <section class="page-heading">
+      <p class="eyebrow">VOID CRUNCH ARCADE</p>
+      <h1>Choose Your <span>Game.</span></h1>
+      <p>Quick, simple games made for a little break and a bit of fun.</p>
+    </section>
+
+    <section class="game-layout">
+      <article class="game-panel">
+        <div class="game-topline"><span class="pill">GAME 01</span><span id="best-score">Best: 0</span></div>
+        <h2>Catch the Crunch</h2>
+        <p>Click the purple cereal rings as they appear. Get as many as you can in 20 seconds!</p>
+        <div class="game-stats"><div><small>TIME</small><strong id="time-left">20</strong></div><div><small>SCORE</small><strong id="score">0</strong></div></div>
+        <div class="game-arena" id="game-arena">
+          <span class="arena-hint" id="arena-hint">Press Start to play!</span>
+          <button class="crunch-target" id="crunch-target" aria-label="Catch the cereal ring" hidden>◎</button>
+        </div>
+        <button class="button primary" id="start-game">Start Game</button>
+        <p class="game-message" id="game-message" aria-live="polite">Ready when you are.</p>
+      </article>
+
+      <aside class="side-panel">
+        <p class="eyebrow">ARCADE QUICK JUMP</p>
+        <h2>More Mini-Games</h2>
+        <p>Switch instantly between arcade challenges without scrolling back up.</p>
+        <div class="quick-links-stack">
+          <a class="button secondary" href="memory.html">🧠 Memory Match (12 Pairs)</a>
+          <a class="button secondary" href="maze.html">🌀 Maze Run (13×13 Labyrinth)</a>
+          <a class="button secondary" href="trivia.html">❓ Void Trivia (12 Questions)</a>
+        </div>
+      </aside>
+    </section>
+
+    <section class="extra-games">
+      <p class="eyebrow">MORE WAYS TO PLAY</p>
+      <h2>Explore the Arcade</h2>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <div class="feature-icon">🧠</div>
+          <h2>Memory Match</h2>
+          <p>Flip cards and find all 12 matching pairs.</p>
+          <a href="memory.html">Play Memory Match →</a>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon">🌀</div>
+          <h2>Maze Run</h2>
+          <p>Navigate dead ends and find the hidden star exit.</p>
+          <a href="maze.html">Play Maze Run →</a>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon">❓</div>
+          <h2>Void Trivia</h2>
+          <p>Answer 12 questions that get harder as you go.</p>
+          <a href="trivia.html">Play Void Trivia →</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <nav class="quick-dock" aria-label="Quick page tabs">
+    <a href="index.html">Home</a>
+    <a class="active" href="games.html">Arcade</a>
+    <a href="fitness.html">Fitness</a>
+    <a href="#top">↑ Top</a>
+  </nav>
+
+  <footer><span>VOID CRUNCH</span> · Play • Move • Earn <span class="footer-note">Scores stay on this device</span></footer>
+</body>
+</html>
